@@ -1,0 +1,100 @@
+{"word": "一", "pinyin": "yi1", "pos": "num", "category": "basic", "radical": "一", "strokes": 1, "definition": "最小的正整数；表示单一、统一、专一", "examples": ["一致", "唯一", "一如既往"]}
+{"word": "二", "pinyin": "er4", "pos": "num", "category": "basic", "radical": "二", "strokes": 2, "definition": "数词，一加一所得；表示次级或两者", "examples": ["二进制", "独一无二"]}
+{"word": "三", "pinyin": "san1", "pos": "num", "category": "basic", "radical": "一", "strokes": 3, "definition": "数词，二加一所得；常虚指多次或众多", "examples": ["三思", "举一反三"]}
+{"word": "人", "pinyin": "ren2", "pos": "n", "category": "basic", "radical": "人", "strokes": 2, "definition": "能制造和使用工具并能进行抽象思维的高等生物", "examples": ["人类", "人工智能"]}
+{"word": "大", "pinyin": "da4", "pos": "adj", "category": "basic", "radical": "大", "strokes": 3, "definition": "在体积、面积、数量、规模或程度上超过一般", "examples": ["大规模", "大内核"]}
+{"word": "小", "pinyin": "xiao3", "pos": "adj", "category": "basic", "radical": "小", "strokes": 3, "definition": "在体积、规模、程度或数量上低于一般", "examples": ["最小权限", "微内核"]}
+{"word": "中", "pinyin": "zhong1", "pos": "n", "category": "basic", "radical": "丨", "strokes": 4, "definition": "中心、内部、适中；中国、中文的简称", "examples": ["中文", "中心", "中间件"]}
+{"word": "国", "pinyin": "guo2", "pos": "n", "category": "basic", "radical": "囗", "strokes": 8, "definition": "国家、邦国、疆域", "examples": ["国家", "国际标准"]}
+{"word": "学", "pinyin": "xue2", "pos": "v", "category": "basic", "radical": "子", "strokes": 8, "definition": "效法、钻研知识；学问、学科", "examples": ["学习", "计算机科学"]}
+{"word": "习", "pinyin": "xi2", "pos": "v", "category": "basic", "radical": "乙", "strokes": 3, "definition": "反复练习、温习；惯常的行为", "examples": ["练习", "习惯"]}
+{"word": "电", "pinyin": "dian4", "pos": "n", "category": "tech", "radical": "田", "strokes": 5, "definition": "电荷运动产生的物理现象；电子设备相关", "examples": ["电脑", "电子", "电路"]}
+{"word": "脑", "pinyin": "nao3", "pos": "n", "category": "basic", "radical": "月", "strokes": 10, "definition": "中枢神经系统的主要部分；比喻核心计算装置", "examples": ["大脑", "电脑"]}
+{"word": "程", "pinyin": "cheng2", "pos": "n", "category": "tech", "radical": "禾", "strokes": 12, "definition": "规矩、法式、步骤、道路段落", "examples": ["程序", "进程", "工程"]}
+{"word": "序", "pinyin": "xu4", "pos": "n", "category": "tech", "radical": "广", "strokes": 7, "definition": "次序、排列规律；文章开篇说明", "examples": ["序列", "程序", "顺序"]}
+{"word": "内", "pinyin": "nei4", "pos": "n", "category": "basic", "radical": "冂", "strokes": 4, "definition": "里面、内部，与“外”相对", "examples": ["内核", "内存", "内网"]}
+{"word": "外", "pinyin": "wai4", "pos": "n", "category": "basic", "radical": "夕", "strokes": 5, "definition": "外面、外部，与“内”相对", "examples": ["外设", "外部接口"]}
+{"word": "核", "pinyin": "he2", "pos": "n", "category": "tech", "radical": "木", "strokes": 10, "definition": "中心、核心部分；核实、审查", "examples": ["内核", "多核", "核验"]}
+{"word": "系", "pinyin": "xi4", "pos": "n", "category": "tech", "radical": "糸", "strokes": 7, "definition": "有联属关系的整体；联结", "examples": ["系统", "体系"]}
+{"word": "统", "pinyin": "tong3", "pos": "v", "category": "tech", "radical": "纟", "strokes": 9, "definition": "总括、统一、率领", "examples": ["统一", "统计", "系统"]}
+{"word": "网", "pinyin": "wang3", "pos": "n", "category": "tech", "radical": "冂", "strokes": 6, "definition": "纵横交织的系统；计算机网络", "examples": ["网络", "网关"]}
+{"word": "络", "pinyin": "luo4", "pos": "n", "category": "tech", "radical": "纟", "strokes": 9, "definition": "网状连结通路", "examples": ["网络", "脉络"]}
+{"word": "安", "pinyin": "an1", "pos": "adj", "category": "basic", "radical": "宀", "strokes": 6, "definition": "安定、稳妥、无危险；安装、设置", "examples": ["安全", "安装"]}
+{"word": "全", "pinyin": "quan2", "pos": "adj", "category": "basic", "radical": "入", "strokes": 6, "definition": "完备、齐全、整个", "examples": ["安全", "全局", "全量"]}
+{"word": "编", "pinyin": "bian1", "pos": "v", "category": "tech", "radical": "纟", "strokes": 12, "definition": "按规则组织、排列、编写代码或文本", "examples": ["编译", "编程", "编码"]}
+{"word": "译", "pinyin": "yi4", "pos": "v", "category": "tech", "radical": "讠", "strokes": 7, "definition": "把一种语言或代码转换成另一种", "examples": ["编译", "翻译", "反编译"]}
+{"word": "语", "pinyin": "yu3", "pos": "n", "category": "basic", "radical": "讠", "strokes": 9, "definition": "话语、表达体系、编程语言", "examples": ["语言", "语法", "语义"]}
+{"word": "言", "pinyin": "yan2", "pos": "n", "category": "basic", "radical": "言", "strokes": 7, "definition": "说的话、陈述、言论", "examples": ["语言", "言简意赅"]}
+{"word": "字", "pinyin": "zi4", "pos": "n", "category": "basic", "radical": "子", "strokes": 6, "definition": "记录语言的符号；计算机中的字长单位", "examples": ["汉字", "字符", "字节"]}
+{"word": "典", "pinyin": "dian3", "pos": "n", "category": "basic", "radical": "八", "strokes": 8, "definition": "标准法则；可供查检的工具书", "examples": ["词典", "字典", "经典"]}
+{"word": "数", "pinyin": "shu4", "pos": "n", "category": "tech", "radical": "攵", "strokes": 13, "definition": "数目、数值；计算", "examples": ["数据", "数学", "数组"]}
+{"word": "据", "pinyin": "ju4", "pos": "n", "category": "tech", "radical": "扌", "strokes": 11, "definition": "凭证、依据；占据", "examples": ["数据", "依据", "证据"]}
+{"word": "算", "pinyin": "suan4", "pos": "v", "category": "tech", "radical": "竹", "strokes": 14, "definition": "核计、推演、运算", "examples": ["算法", "计算", "算力"]}
+{"word": "法", "pinyin": "fa3", "pos": "n", "category": "basic", "radical": "氵", "strokes": 8, "definition": "规范、准则、方法、途径", "examples": ["算法", "语法", "方法"]}
+{"word": "时", "pinyin": "shi2", "pos": "n", "category": "basic", "radical": "日", "strokes": 7, "definition": "时间、时刻、时机", "examples": ["时间", "时钟", "实时"]}
+{"word": "间", "pinyin": "jian1", "pos": "n", "category": "basic", "radical": "门", "strokes": 7, "definition": "中间、空隙、范围", "examples": ["时间", "空间", "区间"]}
+{"word": "空", "pinyin": "kong1", "pos": "adj", "category": "basic", "radical": "穴", "strokes": 8, "definition": "不包含内容；空间、虚空", "examples": ["空间", "空指针", "地址空间"]}
+{"word": "明", "pinyin": "ming2", "pos": "adj", "category": "basic", "radical": "日", "strokes": 8, "definition": "亮、清晰、明白、公开", "examples": ["明确", "明文", "说明"]}
+{"word": "天", "pinyin": "tian1", "pos": "n", "category": "basic", "radical": "大", "strokes": 4, "definition": "天空、自然规律、一昼夜", "examples": ["天文", "天衣无缝"]}
+{"word": "地", "pinyin": "di4", "pos": "n", "category": "basic", "radical": "土", "strokes": 6, "definition": "大地、场所、位置", "examples": ["地址", "本地", "脚踏实地"]}
+{"word": "山", "pinyin": "shan1", "pos": "n", "category": "basic", "radical": "山", "strokes": 3, "definition": "地面高耸的土石隆起", "examples": ["山脉", "稳如泰山"]}
+{"word": "水", "pinyin": "shui3", "pos": "n", "category": "basic", "radical": "水", "strokes": 4, "definition": "无色无味透明液体，生命之源", "examples": ["流水线", "水滴石穿"]}
+{"word": "火", "pinyin": "huo3", "pos": "n", "category": "basic", "radical": "火", "strokes": 4, "definition": "燃烧时发出的光和热", "examples": ["防火墙", "火候"]}
+{"word": "风", "pinyin": "feng1", "pos": "n", "category": "basic", "radical": "风", "strokes": 4, "definition": "空气流动；风气、风险", "examples": ["风险", "风格"]}
+{"word": "木", "pinyin": "mu4", "pos": "n", "category": "basic", "radical": "木", "strokes": 4, "definition": "树木、木材", "examples": ["木构", "移花接木"]}
+{"word": "金", "pinyin": "jin1", "pos": "n", "category": "basic", "radical": "金", "strokes": 8, "definition": "金属、黄金；坚固珍贵", "examples": ["金融", "金石"]}
+{"word": "土", "pinyin": "tu3", "pos": "n", "category": "basic", "radical": "土", "strokes": 3, "definition": "泥土、土地、本土", "examples": ["本土", "国土"]}
+{"word": "日", "pinyin": "ri4", "pos": "n", "category": "basic", "radical": "日", "strokes": 4, "definition": "太阳、白天、日期", "examples": ["日志", "日常"]}
+{"word": "月", "pinyin": "yue4", "pos": "n", "category": "basic", "radical": "月", "strokes": 4, "definition": "月球、月份", "examples": ["月度", "岁月"]}
+{"word": "星", "pinyin": "xing1", "pos": "n", "category": "basic", "radical": "日", "strokes": 9, "definition": "天体、星辰；细微点状物", "examples": ["星辰", "星环"]}
+{"word": "光", "pinyin": "guang1", "pos": "n", "category": "basic", "radical": "儿", "strokes": 6, "definition": "光线、光亮、荣誉", "examples": ["光纤", "光学"]}
+{"word": "心", "pinyin": "xin1", "pos": "n", "category": "basic", "radical": "心", "strokes": 4, "definition": "心脏；中心、思想意识", "examples": ["核心", "中心"]}
+{"word": "手", "pinyin": "shou3", "pos": "n", "category": "basic", "radical": "手", "strokes": 4, "definition": "人上肢前端能拿东西的部分；技能、方法", "examples": ["手册", "手工"]}
+{"word": "目", "pinyin": "mu4", "pos": "n", "category": "basic", "radical": "目", "strokes": 5, "definition": "眼睛；条目、分类", "examples": ["目录", "目标", "项目"]}
+{"word": "口", "pinyin": "kou3", "pos": "n", "category": "basic", "radical": "口", "strokes": 3, "definition": "嘴；出入通道、接口", "examples": ["端口", "接口", "串口"]}
+{"word": "行", "pinyin": "xing2", "pos": "v", "category": "basic", "radical": "行", "strokes": 6, "definition": "走、运行、执行；行业、行列", "examples": ["运行", "执行", "命令行"]}
+{"word": "生", "pinyin": "sheng1", "pos": "v", "category": "basic", "radical": "生", "strokes": 5, "definition": "产生、形成、生存、生命", "examples": ["生成", "生命周期"]}
+{"word": "开", "pinyin": "kai1", "pos": "v", "category": "basic", "radical": "廾", "strokes": 4, "definition": "打开、启动、开放、展开", "examples": ["开源", "开发", "开机"]}
+{"word": "关", "pinyin": "guan1", "pos": "v", "category": "basic", "radical": "八", "strokes": 6, "definition": "闭合、停止、关联、关键", "examples": ["关闭", "关键字", "网关"]}
+{"word": "入", "pinyin": "ru4", "pos": "v", "category": "basic", "radical": "入", "strokes": 2, "definition": "进入、输入、纳入", "examples": ["入口", "输入", "入库"]}
+{"word": "出", "pinyin": "chu1", "pos": "v", "category": "basic", "radical": "凵", "strokes": 5, "definition": "向外、输出、产生", "examples": ["输出", "导出", "出口"]}
+{"word": "上", "pinyin": "shang4", "pos": "n", "category": "basic", "radical": "一", "strokes": 3, "definition": "高处、前面、向上、上传", "examples": ["上下文", "上限", "上传"]}
+{"word": "下", "pinyin": "xia4", "pos": "n", "category": "basic", "radical": "一", "strokes": 3, "definition": "低处、后面、向下、下载", "examples": ["下载", "下沉", "下限"]}
+{"word": "左", "pinyin": "zuo3", "pos": "n", "category": "basic", "radical": "工", "strokes": 5, "definition": "面向北时的西侧；左侧", "examples": ["左移", "左值"]}
+{"word": "右", "pinyin": "you4", "pos": "n", "category": "basic", "radical": "口", "strokes": 5, "definition": "面向北时的东侧；右侧", "examples": ["右移", "右值"]}
+{"word": "前", "pinyin": "qian2", "pos": "n", "category": "basic", "radical": "刂", "strokes": 9, "definition": "正面、先期、前端", "examples": ["前端", "前缀"]}
+{"word": "后", "pinyin": "hou4", "pos": "n", "category": "basic", "radical": "口", "strokes": 6, "definition": "背面、未来、后端", "examples": ["后端", "后台", "后缀"]}
+{"word": "高", "pinyin": "gao1", "pos": "adj", "category": "basic", "radical": "高", "strokes": 10, "definition": "由下到上距离大；等级、程度超常", "examples": ["高频", "高级", "高危"]}
+{"word": "低", "pinyin": "di1", "pos": "adj", "category": "basic", "radical": "亻", "strokes": 7, "definition": "距底面近；程度或层级靠下", "examples": ["底层", "低延迟"]}
+{"word": "快", "pinyin": "kuai4", "pos": "adj", "category": "basic", "radical": "忄", "strokes": 7, "definition": "速度高、敏捷", "examples": ["快照", "快捷"]}
+{"word": "慢", "pinyin": "man4", "pos": "adj", "category": "basic", "radical": "忄", "strokes": 14, "definition": "速度低、迟缓", "examples": ["慢查询", "缓慢"]}
+{"word": "新", "pinyin": "xin1", "pos": "adj", "category": "basic", "radical": "斤", "strokes": 13, "definition": "刚出现、未用过、更新", "examples": ["创新", "更新", "新建"]}
+{"word": "旧", "pinyin": "jiu4", "pos": "adj", "category": "basic", "radical": "丨", "strokes": 5, "definition": "过时的、早先的", "examples": ["兼容旧版", "守旧"]}
+{"word": "真", "pinyin": "zhen1", "pos": "adj", "category": "basic", "radical": "目", "strokes": 10, "definition": "符合事实；布尔逻辑真值", "examples": ["真值", "真实", "去伪存真"]}
+{"word": "假", "pinyin": "jia3", "pos": "adj", "category": "basic", "radical": "亻", "strokes": 11, "definition": "不真实、假设；布尔逻辑假值", "examples": ["假值", "假设"]}
+{"word": "多", "pinyin": "duo1", "pos": "adj", "category": "basic", "radical": "夕", "strokes": 6, "definition": "数量大、种类丰富", "examples": ["多线程", "多核", "多平台"]}
+{"word": "少", "pinyin": "shao3", "pos": "adj", "category": "basic", "radical": "小", "strokes": 4, "definition": "数量小、缺乏", "examples": ["最少", "缺少"]}
+{"word": "起", "pinyin": "qi3", "pos": "v", "category": "basic", "radical": "走", "strokes": 10, "definition": "开始、启动、升起", "examples": ["起点", "发起"]}
+{"word": "止", "pinyin": "zhi3", "pos": "v", "category": "basic", "radical": "止", "strokes": 4, "definition": "停止、终止、截止", "examples": ["终止", "禁止"]}
+{"word": "始", "pinyin": "shi3", "pos": "n", "category": "basic", "radical": "女", "strokes": 8, "definition": "起初、开端", "examples": ["初始化", "始终"]}
+{"word": "终", "pinyin": "zhong1", "pos": "n", "category": "basic", "radical": "纟", "strokes": 8, "definition": "末尾、结束", "examples": ["终端", "终止", "始终"]}
+{"word": "动", "pinyin": "dong4", "pos": "v", "category": "basic", "radical": "力", "strokes": 6, "definition": "改变位置或状态；启动、运行", "examples": ["动态", "驱动", "自动"]}
+{"word": "静", "pinyin": "jing4", "pos": "adj", "category": "basic", "radical": "青", "strokes": 14, "definition": "静止、不变、无声", "examples": ["静态", "静默"]}
+{"word": "正", "pinyin": "zheng4", "pos": "adj", "category": "basic", "radical": "止", "strokes": 5, "definition": "合乎规范、正确、正向", "examples": ["正则", "正式", "守正"]}
+{"word": "反", "pinyin": "fan3", "pos": "v", "category": "basic", "radical": "又", "strokes": 4, "definition": "相反、逆向、回溯", "examples": ["反向", "反馈", "反汇编"]}
+{"word": "和", "pinyin": "he2", "pos": "conj", "category": "basic", "radical": "口", "strokes": 8, "definition": "协调、并列、求和", "examples": ["校验和", "和谐"]}
+{"word": "平", "pinyin": "ping2", "pos": "adj", "category": "basic", "radical": "干", "strokes": 5, "definition": "均等、稳定、平台", "examples": ["平台", "平衡"]}
+{"word": "道", "pinyin": "dao4", "pos": "n", "category": "basic", "radical": "辶", "strokes": 12, "definition": "道路、通道、规律、原理", "examples": ["管道", "通道", "道理"]}
+{"word": "理", "pinyin": "li3", "pos": "n", "category": "basic", "radical": "王", "strokes": 11, "definition": "事物的规律、管理、处理", "examples": ["管理", "处理", "原理"]}
+{"word": "义", "pinyin": "yi4", "pos": "n", "category": "basic", "radical": "丶", "strokes": 3, "definition": "含义、意义、公正之道", "examples": ["定义", "语义", "释义"]}
+{"word": "信", "pinyin": "xin4", "pos": "n", "category": "basic", "radical": "亻", "strokes": 9, "definition": "消息、信号、可信、信用", "examples": ["信息", "信号", "信任"]}
+{"word": "智", "pinyin": "zhi4", "pos": "n", "category": "basic", "radical": "日", "strokes": 12, "definition": "聪明、才智、智能", "examples": ["智能", "智慧"]}
+{"word": "文", "pinyin": "wen2", "pos": "n", "category": "basic", "radical": "文", "strokes": 4, "definition": "文字、文本、文件、文化", "examples": ["文件", "文档", "中文"]}
+{"word": "工", "pinyin": "gong1", "pos": "n", "category": "basic", "radical": "工", "strokes": 3, "definition": "技艺、工具、工程、工作", "examples": ["工具", "工程", "工作流"]}
+{"word": "科", "pinyin": "ke1", "pos": "n", "category": "basic", "radical": "禾", "strokes": 9, "definition": "分类、科学、技术门类", "examples": ["科学", "科技"]}
+{"word": "技", "pinyin": "ji4", "pos": "n", "category": "basic", "radical": "扌", "strokes": 7, "definition": "专门的技能、技术", "examples": ["技术", "科技"]}
+{"word": "术", "pinyin": "shu4", "pos": "n", "category": "basic", "radical": "木", "strokes": 5, "definition": "方法、技艺、术语", "examples": ["技术", "术语", "算术"]}
+{"word": "书", "pinyin": "shu1", "pos": "n", "category": "basic", "radical": "乙", "strokes": 4, "definition": "书写、书籍、文件", "examples": ["证书", "规格书"]}
+{"word": "底", "pinyin": "di3", "pos": "n", "category": "basic", "radical": "广", "strokes": 8, "definition": "最下层、基础、根基", "examples": ["底层", "以底为基"]}
+{"word": "零", "pinyin": "ling2", "pos": "num", "category": "basic", "radical": "雨", "strokes": 13, "definition": "数值 0；起点、无依赖", "examples": ["零依赖", "清零", "以零为素"]}
+{"word": "素", "pinyin": "su4", "pos": "n", "category": "basic", "radical": "糸", "strokes": 10, "definition": "基本成分、本源、要素", "examples": ["元素", "像素", "以零为素"]}

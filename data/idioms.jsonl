@@ -1,0 +1,45 @@
+{"word": "实事求是", "pinyin": "shi2 shi4 qiu2 shi4", "pos": "idiom", "category": "idiom", "origin": "《汉书·河间献王德传》", "definition": "从实际出发，以客观证据探求事物真相与规律，不夸大也不虚饰", "examples": ["工程状态文档坚持实事求是，严格区分已验证与计划中"]}
+{"word": "循序渐进", "pinyin": "xun2 xu4 jian4 jin4", "pos": "idiom", "category": "idiom", "origin": "《论语·宪问》朱熹注", "definition": "按照既定次序和步骤由浅入深地逐步推进", "examples": ["内核开发从 M0 到 M5 循序渐进地验证每个里程碑"]}
+{"word": "精益求精", "pinyin": "jing1 yi4 qiu2 jing1", "pos": "idiom", "category": "idiom", "origin": "《论语·学而》朱熹注", "definition": "已经很好，还追求更加完善与精确", "examples": ["持续安全审计体现了团队对代码质量精益求精的态度"]}
+{"word": "一举两得", "pinyin": "yi1 ju3 liang3 de2", "pos": "idiom", "category": "idiom", "origin": "《晋书·束皙传》", "definition": "做一件事同时获得两方面的益处", "examples": ["统一契约既降低耦合又便于自动化测试，可谓一举两得"]}
+{"word": "画龙点睛", "pinyin": "hua4 long2 dian3 jing1", "pos": "idiom", "category": "idiom", "origin": "《历代名画记》", "definition": "比喻在关键之处加上点睛之笔，使整体立刻生动有力", "examples": ["清晰的架构图在整篇文档中起到了画龙点睛的作用"]}
+{"word": "融会贯通", "pinyin": "rong2 hui4 guan4 tong1", "pos": "idiom", "category": "idiom", "origin": "《朱子全书》", "definition": "把各方面的知识与模块融合理解，全面贯通", "examples": ["理解页表、调度与 VFS 后才能对操作系统融会贯通"]}
+{"word": "举一反三", "pinyin": "ju3 yi1 fan3 san1", "pos": "idiom", "category": "idiom", "origin": "《论语·述而》", "definition": "从一件事情类推并理解其他同类问题", "examples": ["排查一处越界缺陷后举一反三，顺手审计了所有系统调用"]}
+{"word": "厚积薄发", "pinyin": "hou4 ji1 bo2 fa1", "pos": "idiom", "category": "idiom", "origin": "苏轼《杂说送张琥》", "definition": "经过长期扎实积累后，在恰当时机稳健释放成果", "examples": ["底层基础设施建设贵在厚积薄发"]}
+{"word": "水滴石穿", "pinyin": "shui3 di1 shi2 chuan1", "pos": "idiom", "category": "idiom", "origin": "《汉书·枚乘传》", "definition": "比喻只要持续坚持，再小的力量也能攻克难题", "examples": ["日复一日补齐单元测试，水滴石穿"]}
+{"word": "防微杜渐", "pinyin": "fang2 wei1 du4 jian4", "pos": "idiom", "category": "idiom", "origin": "《后汉书·丁鸿传》", "definition": "在隐患刚刚露头时就及时制止，防止其发展蔓延", "examples": ["在 CI 中加入密钥扫描能够防微杜渐"]}
+{"word": "未雨绸缪", "pinyin": "wei4 yu3 chou2 mou2", "pos": "idiom", "category": "idiom", "origin": "《诗经·豳风·鸱鸮》", "definition": "趁事情尚未发生之前预先做好准备和防护", "examples": ["升级数据库前先做加密备份是未雨绸缪的好习惯"]}
+{"word": "化繁为简", "pinyin": "hua4 fan2 wei2 jian3", "pos": "idiom", "category": "idiom", "origin": "现代工程常用成语", "definition": "将错综复杂的结构提炼为简洁清晰的模型", "examples": ["合理的抽象能够化繁为简，降低维护成本"]}
+{"word": "有的放矢", "pinyin": "you3 di4 fang4 shi3", "pos": "idiom", "category": "idiom", "origin": "现代常用成语", "definition": "做事情有明确的目标和针对性", "examples": ["先收集失败日志再动手修改才能做到有的放矢"]}
+{"word": "追本溯源", "pinyin": "zhui1 ben3 su4 yuan2", "pos": "idiom", "category": "idiom", "origin": "清·张澍《姓氏寻源》", "definition": "追究事物的根本原因与最初来源", "examples": ["排查并发死锁必须追本溯源，不能仅靠加延时掩盖"]}
+{"word": "去伪存真", "pinyin": "qu4 wei3 cun2 zhen1", "pos": "idiom", "category": "idiom", "origin": "现代常用成语", "definition": "去掉虚假与失实的部分，保留真实可靠的证据", "examples": ["逐分支审计源码历史有助于去伪存真"]}
+{"word": "知行合一", "pinyin": "zhi1 xing2 he2 yi1", "pos": "idiom", "category": "idiom", "origin": "王守仁《传习录》", "definition": "理论认识与实际实践紧密结合、相互印证", "examples": ["架构设计与可运行测试同步推进正是知行合一"]}
+{"word": "温故知新", "pinyin": "wen1 gu4 zhi1 xin1", "pos": "idiom", "category": "idiom", "origin": "《论语·为政》", "definition": "温习已有知识与历史记录，从中获得新的理解与启示", "examples": ["复盘历史归档报告常常能温故知新"]}
+{"word": "学以致用", "pinyin": "xue2 yi3 zhi4 yong4", "pos": "idiom", "category": "idiom", "origin": "现代常用成语", "definition": "为了实际应用而学习，把所学知识落到实践中", "examples": ["把编译原理学以致用，亲手实现一门中文编程语言"]}
+{"word": "千锤百炼", "pinyin": "qian1 chui2 bai3 lian4", "pos": "idiom", "category": "idiom", "origin": "清·赵翼《瓯北诗话》", "definition": "比喻经历无数次反复打磨和严格考验", "examples": ["核心协议经过千锤百炼才趋于稳定"]}
+{"word": "一丝不苟", "pinyin": "yi1 si1 bu4 gou3", "pos": "idiom", "category": "idiom", "origin": "清·吴敬梓《儒林外史》", "definition": "办事极其认真细致，连最细微的边界都不马虎", "examples": ["内核指针边界校验必须一丝不苟"]}
+{"word": "统筹兼顾", "pinyin": "tong3 chou2 jian1 gu4", "pos": "idiom", "category": "idiom", "origin": "现代常用成语", "definition": "从全局出发通盘规划，妥善照顾各方需求", "examples": ["多仓库整合需要统筹兼顾稳定性与演进速度"]}
+{"word": "集思广益", "pinyin": "ji2 si1 guang3 yi4", "pos": "idiom", "category": "idiom", "origin": "诸葛亮《教与军师长史参军掾属》", "definition": "集中大家的智慧，广泛吸收有益意见", "examples": ["开源社区通过 PR 评审集思广益"]}
+{"word": "与时俱进", "pinyin": "yu3 shi2 ju4 jin4", "pos": "idiom", "category": "idiom", "origin": "《周易·益》引申", "definition": "随着时代和技术环境的发展而不断更新进步", "examples": ["工具链与持续集成配置需要与时俱进"]}
+{"word": "守正创新", "pinyin": "shou3 zheng4 chuang4 xin1", "pos": "idiom", "category": "idiom", "origin": "《汉书》引申", "definition": "坚守正确原则与根基，同时勇于探索新方法", "examples": ["保留历史分支同时推进新架构，正是守正创新"]}
+{"word": "脚踏实地", "pinyin": "jiao3 ta4 shi2 di4", "pos": "idiom", "category": "idiom", "origin": "宋·邵伯温《邵氏闻见前录》", "definition": "做事踏实稳健，不浮躁、不空谈", "examples": ["脚踏实地修好每一个失败的测试用例"]}
+{"word": "持之以恒", "pinyin": "chi2 zhi1 yi3 heng2", "pos": "idiom", "category": "idiom", "origin": "清·曾国藩《家训》", "definition": "长久坚持下去，不半途而废", "examples": ["长期维护开源项目需要持之以恒"]}
+{"word": "游刃有余", "pinyin": "you2 ren4 you3 yu2", "pos": "idiom", "category": "idiom", "origin": "《庄子·养生主》", "definition": "比喻技术纯熟、经验丰富，解决问题轻松自如", "examples": ["掌握命令行工具后处理大规模日志游刃有余"]}
+{"word": "迎刃而解", "pinyin": "ying2 ren4 er2 jie3", "pos": "idiom", "category": "idiom", "origin": "《晋书·杜预传》", "definition": "比喻抓住主要矛盾后，其余问题便顺利解决", "examples": ["固定 QEMU 版本后，串口无输出的问题迎刃而解"]}
+{"word": "豁然开朗", "pinyin": "huo4 ran2 kai1 lang3", "pos": "idiom", "category": "idiom", "origin": "陶渊明《桃花源记》", "definition": "由狭窄阴暗突然变得开阔明亮；比喻突然领悟", "examples": ["读完链接脚本与启动汇编后，他对内存布局豁然开朗"]}
+{"word": "深入浅出", "pinyin": "shen1 ru4 qian3 chu1", "pos": "idiom", "category": "idiom", "origin": "《后汉书》引申", "definition": "内容深刻而表达通俗易懂", "examples": ["这份教程深入浅出地讲清了 AArch64 异常向量"]}
+{"word": "言简意赅", "pinyin": "yan2 jian3 yi4 gai1", "pos": "idiom", "category": "idiom", "origin": "宋·张端义《贵耳集》", "definition": "言语简练而意思完备透彻", "examples": ["提交说明应当言简意赅地交代变更原因"]}
+{"word": "提纲挈领", "pinyin": "ti2 gang1 qie4 ling3", "pos": "idiom", "category": "idiom", "origin": "《荀子·劝学》引申", "definition": "抓住事务的总纲与关键要点", "examples": ["目录索引提纲挈领地呈现了全仓结构"]}
+{"word": "井井有条", "pinyin": "jing3 jing3 you3 tiao2", "pos": "idiom", "category": "idiom", "origin": "《荀子·儒效》", "definition": "形容条理清晰、秩序井然，毫不混乱", "examples": ["文档、源码与归档分层存放，井井有条"]}
+{"word": "有条不紊", "pinyin": "you3 tiao2 bu4 wen3", "pos": "idiom", "category": "idiom", "origin": "《尚书·盘庚上》", "definition": "做事有条理、有次序，一点也不乱", "examples": ["团队有条不紊地完成了十六个仓库的发布校验"]}
+{"word": "严丝合缝", "pinyin": "yan2 si1 he2 feng4", "pos": "idiom", "category": "idiom", "origin": "清·文康《儿女英雄传》", "definition": "缝隙密合严实；比喻逻辑与接口严密无缝", "examples": ["结构体对齐与二进制协议定义严丝合缝"]}
+{"word": "安如磐石", "pinyin": "an1 ru2 pan2 shi2", "pos": "idiom", "category": "idiom", "origin": "《荀子·富国》", "definition": "像大岩石一样稳固安宁，不可动摇", "examples": ["完备的回归测试让主线发布安如磐石"]}
+{"word": "居安思危", "pinyin": "ju1 an1 si1 wei2", "pos": "idiom", "category": "idiom", "origin": "《左传·襄公十一年》", "definition": "处在安稳环境时仍保持警惕，提前防范风险", "examples": ["即便测试全绿也要居安思危，定期复核权限边界"]}
+{"word": "有备无患", "pinyin": "you3 bei4 wu2 huan4", "pos": "idiom", "category": "idiom", "origin": "《尚书·说命中》", "definition": "事先做好充分准备，就可以避免祸患", "examples": ["保留回滚方案和校验清单才能有备无患"]}
+{"word": "百折不挠", "pinyin": "bai3 zhe2 bu4 nao2", "pos": "idiom", "category": "idiom", "origin": "汉·蔡邕《太尉乔玄碑》", "definition": "无论遭遇多少挫折都不屈服退缩", "examples": ["面对底层硬件调试难题要有百折不挠的韧性"]}
+{"word": "锲而不舍", "pinyin": "qie4 er2 bu4 she3", "pos": "idiom", "category": "idiom", "origin": "《荀子·劝学》", "definition": "不停地雕刻打磨；比喻有恒心、有毅力", "examples": ["锲而不舍地完善文档和工具链"]}
+{"word": "自强不息", "pinyin": "zi4 qiang2 bu4 xi1", "pos": "idiom", "category": "idiom", "origin": "《周易·乾》", "definition": "自觉努力向上，永不懈怠", "examples": ["独立研发底层系统需要自强不息的精神"]}
+{"word": "格物致知", "pinyin": "ge2 wu4 zhi4 zhi1", "pos": "idiom", "category": "idiom", "origin": "《礼记·大学》", "definition": "穷究事物原理从而获得真知", "examples": ["通过阅读源码和实测验证践行格物致知"]}
+{"word": "海纳百川", "pinyin": "hai3 na4 bai3 chuan1", "pos": "idiom", "category": "idiom", "origin": "《管子·形势解》", "definition": "大海能容纳无数江河；比喻胸怀宽广、兼容多方所长", "examples": ["统一平台海纳百川，兼容多种运行时与工具"]}
+{"word": "相辅相成", "pinyin": "xiang1 fu3 xiang1 cheng2", "pos": "idiom", "category": "idiom", "origin": "《汉书·艺文志》", "definition": "两件事物互相配合、互相补充，缺一不可", "examples": ["静态类型检查与动态单元测试相辅相成"]}
+{"word": "返璞归真", "pinyin": "fan3 pu2 gui1 zhen1", "pos": "idiom", "category": "idiom", "origin": "《战国策·齐策四》", "definition": "去掉繁复外饰，回归质朴本真的本质", "examples": ["零依赖标准库设计体现了返璞归真的工程美学"]}

@@ -1,0 +1,68 @@
+{"word": "操作系统", "pinyin": "cao1 zuo4 xi4 tong3", "pos": "n", "category": "tech", "definition": "管理计算机硬件与软件资源、为应用程序提供统一服务的核心系统软件", "examples": ["COXVBN-OS 是一个面向 AArch64 架构的实验性操作系统"]}
+{"word": "内核", "pinyin": "nei4 he2", "pos": "n", "category": "tech", "definition": "操作系统最底层的核心部分，负责进程调度、内存管理、设备驱动与系统调用", "examples": ["大内核与微内核在隔离和性能间有不同权衡"]}
+{"word": "编译器", "pinyin": "bian1 yi4 qi4", "pos": "n", "category": "tech", "definition": "将高级编程语言源代码翻译为中间字节码或目标机器码的程序", "examples": ["中文编译器先进行词法和语法分析，再生成目标代码"]}
+{"word": "词典", "pinyin": "ci2 dian3", "pos": "n", "category": "basic", "definition": "收集词汇并按一定顺序排列、解释词义和用法的参考工具书或数据库", "examples": ["使用命令行工具检索词典条目"]}
+{"word": "语料库", "pinyin": "yu3 liao4 ku4", "pos": "n", "category": "tech", "definition": "按语言学原则大规模收集、存储和标注的真实文本集合", "examples": ["基于语料库可以统计高频汉字与搭配规律"]}
+{"word": "人工智能", "pinyin": "ren2 gong1 zhi4 neng2", "pos": "n", "category": "tech", "definition": "研究与开发用于模拟、延伸和扩展人类智能的理论、方法与系统", "examples": ["人工智能辅助软件工程与自动化测试"]}
+{"word": "网络安全", "pinyin": "wang3 luo4 an1 quan2", "pos": "n", "category": "tech", "definition": "保护网络系统与数据免遭未授权访问、篡改、泄露或中断的技术与管理措施", "examples": ["网络安全审计必须在明确授权范围内进行"]}
+{"word": "数据结构", "pinyin": "shu4 ju4 jie2 gou4", "pos": "n", "category": "tech", "definition": "计算机中组织、存储和管理数据元素及其相互关系的方式", "examples": ["哈希表、树和队列是常见的数据结构"]}
+{"word": "算法", "pinyin": "suan4 fa3", "pos": "n", "category": "tech", "definition": "解决特定计算问题的一组清晰、有限且可执行的操作步骤", "examples": ["算法的时间复杂度和空间复杂度直接决定扩展性"]}
+{"word": "分布式", "pinyin": "fen1 bu4 shi4", "pos": "adj", "category": "tech", "definition": "由多台独立节点通过网络协同完成共同任务的系统架构形态", "examples": ["分布式系统需要处理网络分区与一致性问题"]}
+{"word": "容器", "pinyin": "rong2 qi4", "pos": "n", "category": "tech", "definition": "基于操作系统级虚拟化实现的轻量级应用隔离与交付单元", "examples": ["使用容器封装构建环境以保证可复现性"]}
+{"word": "虚拟化", "pinyin": "xu1 ni3 hua4", "pos": "n", "category": "tech", "definition": "将物理计算、存储或网络资源抽象为多个逻辑实例的技术", "examples": ["QEMU 通过虚拟化在宿主机上模拟 AArch64 硬件"]}
+{"word": "文件系统", "pinyin": "wen2 jian4 xi4 tong3", "pos": "n", "category": "tech", "definition": "操作系统用于组织、命名、存储和检索持久化数据的结构与机制", "examples": ["内核已支持 ramfs 根文件系统和只读 ext2 挂载"]}
+{"word": "调度器", "pinyin": "diao4 du4 qi4", "pos": "n", "category": "tech", "definition": "决定就绪进程或线程按何种顺序和时间片占用处理器的内核组件", "examples": ["时间片轮转调度器支持进程阻塞与唤醒"]}
+{"word": "进程", "pinyin": "jin4 cheng2", "pos": "n", "category": "tech", "definition": "操作系统分配地址空间与文件描述符等资源的基本执行单位", "examples": ["父进程通过 fork 创建子进程并用 wait 回收僵尸状态"]}
+{"word": "线程", "pinyin": "xian4 cheng2", "pos": "n", "category": "tech", "definition": "共享同一进程地址空间与资源、拥有独立栈和寄存器的调度执行流", "examples": ["多线程并发访问共享数据时需要同步保护"]}
+{"word": "信号", "pinyin": "xin4 hao4", "pos": "n", "category": "tech", "definition": "操作系统向进程发送的异步事件通知机制", "examples": ["用户态可注册信号处理函数并在返回时执行 sigreturn"]}
+{"word": "管道", "pinyin": "guan3 dao4", "pos": "n", "category": "tech", "definition": "用于进程间单向字节流通信的内核缓冲通道", "examples": ["通过 pipe 系统调用创建读写两端文件描述符"]}
+{"word": "内存", "pinyin": "nei4 cun2", "pos": "n", "category": "tech", "definition": "供处理器直接寻址和高速读写的主存储器", "examples": ["释放地址空间时必须防止内存泄漏与重复释放"]}
+{"word": "页表", "pinyin": "ye4 biao3", "pos": "n", "category": "tech", "definition": "记录虚拟内存页与物理内存页映射关系及访问权限的层级结构", "examples": ["每个用户进程拥有独立的 TTBR0 多级页表"]}
+{"word": "驱动", "pinyin": "qu1 dong4", "pos": "n", "category": "tech", "definition": "操作硬件设备并向上层内核提供统一抽象接口的软件模块", "examples": ["驱动模型通过设备树 compatible 属性匹配并执行 probe"]}
+{"word": "协议", "pinyin": "xie2 yi4", "pos": "n", "category": "tech", "definition": "通信双方或模块之间共同遵守的数据格式、时序与行为约定", "examples": ["跨仓库契约使用版本化 JSON 协议定义"]}
+{"word": "加密", "pinyin": "jia1 mi4", "pos": "v", "category": "tech", "definition": "利用密码算法将明文转换为密文以保障机密性的过程", "examples": ["全量任务备份使用 AES-256-GCM 加密保护"]}
+{"word": "签名", "pinyin": "qian1 ming2", "pos": "n", "category": "tech", "definition": "利用非对称密码验证数据来源真实性与完整性的数字凭证", "examples": ["正式发布的安装包应核验数字签名与哈希"]}
+{"word": "校验", "pinyin": "jiao4 yan4", "pos": "v", "category": "tech", "definition": "通过规则检查或哈希比对确认数据完整、合法且未被篡改", "examples": ["发行版附带 SHA256SUMS.txt 供下载后校验"]}
+{"word": "开源", "pinyin": "kai1 yuan2", "pos": "adj", "category": "tech", "definition": "开放源代码并允许在许可证条款下自由使用、研究、修改和分发的模式", "examples": ["本项目采用 MIT 开源许可证"]}
+{"word": "版本控制", "pinyin": "ban3 ben3 kong4 zhi4", "pos": "n", "category": "tech", "definition": "系统化记录文件历史变更、支持分支协作与回溯管理的工程机制", "examples": ["使用 Git 分支策略隔离功能开发与主线发布"]}
+{"word": "持续集成", "pinyin": "chi2 xu4 ji2 cheng2", "pos": "n", "category": "tech", "definition": "每次代码提交后自动执行构建、静态检查与测试验证的工程实践", "examples": ["持续集成工作流在每次推送时自动运行单元测试"]}
+{"word": "自动化", "pinyin": "zi4 dong4 hua4", "pos": "n", "category": "tech", "definition": "用脚本、工具或系统替代重复人工操作以提高准确性和效率", "examples": ["自动化发布流程在打标签后自动生成归档包"]}
+{"word": "测试", "pinyin": "ce4 shi4", "pos": "v", "category": "tech", "definition": "通过构造输入并断言输出结果来验证软件是否满足预期规格", "examples": ["先跑通单元测试与集成测试再对外发布"]}
+{"word": "文档", "pinyin": "wen2 dang4", "pos": "n", "category": "tech", "definition": "记录系统设计、接口规范、操作指南与验收状态的书面资料", "examples": ["代码变更必须同步更新对应模块文档"]}
+{"word": "架构", "pinyin": "jia4 gou4", "pos": "n", "category": "tech", "definition": "系统的顶层结构划分、模块职责、交互边界与演进约束", "examples": ["清晰的架构边界有助于多仓库独立演进"]}
+{"word": "接口", "pinyin": "jie1 kou3", "pos": "n", "category": "tech", "definition": "模块、服务或硬件之间暴露的调用入口与数据约定", "examples": ["面向接口编程降低模块之间的耦合度"]}
+{"word": "模块", "pinyin": "mo2 kuai4", "pos": "n", "category": "tech", "definition": "职责单一、边界清晰且可独立维护和复用的功能单元", "examples": ["将词法分析、语法解析与代码生成拆分为独立模块"]}
+{"word": "规范", "pinyin": "gui1 fan4", "pos": "n", "category": "basic", "definition": "明确约定的格式、标准或行为准则", "examples": ["所有词条文件必须符合 UTF-8 无 BOM 规范"]}
+{"word": "基准", "pinyin": "ji1 zhun3", "pos": "n", "category": "tech", "definition": "用于比较性能、版本状态或回归变化的参考基线", "examples": ["在重构前先记录当前版本的测试基准"]}
+{"word": "性能", "pinyin": "xing4 neng2", "pos": "n", "category": "tech", "definition": "系统在吞吐量、响应延迟与资源占用方面的综合表现", "examples": ["避免在热路径中执行不必要的内存分配以提升性能"]}
+{"word": "兼容", "pinyin": "jian1 rong2", "pos": "v", "category": "tech", "definition": "不同版本、平台或组件之间能够协同工作而不发生破坏性冲突", "examples": ["新接口保持对旧版命令行参数的向后兼容"]}
+{"word": "调试", "pinyin": "tiao2 shi4", "pos": "v", "category": "tech", "definition": "定位、分析并排除程序缺陷与运行异常的过程", "examples": ["结合串口日志与异常寄存器转储调试内核故障"]}
+{"word": "日志", "pinyin": "ri4 zhi4", "pos": "n", "category": "tech", "definition": "按时间顺序记录系统运行状态、事件与错误信息的文本流", "examples": ["生产日志严禁输出明文密码或访问令牌"]}
+{"word": "监控", "pinyin": "jian1 kong4", "pos": "v", "category": "tech", "definition": "持续采集系统指标并及时发现异常波动或故障", "examples": ["监控后台服务健康状态与端口连通性"]}
+{"word": "审计", "pinyin": "shen3 ji4", "pos": "v", "category": "tech", "definition": "对代码、权限、操作记录或安全边界进行系统化核查与追溯", "examples": ["高危工具调用均写入不可篡改的审计日志"]}
+{"word": "权限", "pinyin": "quan2 xian4", "pos": "n", "category": "tech", "definition": "主体对特定资源或操作被允许执行的范围与级别", "examples": ["遵循最小权限原则隔离用户态与内核态"]}
+{"word": "隔离", "pinyin": "ge2 li2", "pos": "v", "category": "tech", "definition": "限制不同进程、租户或模块之间的直接访问以控制故障和安全边界", "examples": ["页表权限位与 UXN 共同保障地址空间隔离"]}
+{"word": "沙箱", "pinyin": "sha1 xiang1", "pos": "n", "category": "tech", "definition": "为不可信或实验性代码提供受限资源的隔离运行环境", "examples": ["在离线沙箱内验证行为模拟而不触碰宿主机"]}
+{"word": "部署", "pinyin": "bu4 shu3", "pos": "v", "category": "tech", "definition": "将构建完成的软件安装、配置并上线到目标运行环境", "examples": ["通过脚本一键启动三端口服务完成部署"]}
+{"word": "运维", "pinyin": "yun4 wei2", "pos": "n", "category": "tech", "definition": "保障软件与基础设施稳定运行、监控、排障与持续交付的工作", "examples": ["运维工具箱集成了常用网络探测与系统诊断命令"]}
+{"word": "备份", "pinyin": "bei4 fen4", "pos": "n", "category": "tech", "definition": "为防止数据丢失而额外保存的可恢复副本", "examples": ["修改配置前先自动创建带时间戳的备份"]}
+{"word": "恢复", "pinyin": "hui1 fu4", "pos": "v", "category": "tech", "definition": "在故障或误操作后将系统与数据还原到正常可用状态", "examples": ["卸载脚本支持从最近一次备份自动恢复原配置"]}
+{"word": "快照", "pinyin": "kuai4 zhao4", "pos": "n", "category": "tech", "definition": "记录某一时刻系统状态、磁盘或仓库目录的只读副本", "examples": ["将构建诊断状态写入独立的状态快照分支"]}
+{"word": "终端", "pinyin": "zhong1 duan1", "pos": "n", "category": "tech", "definition": "用户与操作系统交互的字符或图形输入输出界面", "examples": ["通过 Web 终端直接向内核串口发送命令"]}
+{"word": "命令行", "pinyin": "ming4 ling4 hang2", "pos": "n", "category": "tech", "definition": "通过键入文本指令控制程序运行的交互方式", "examples": ["词典工具提供查询、检索、统计和导出命令行子命令"]}
+{"word": "脚本", "pinyin": "jiao3 ben3", "pos": "n", "category": "tech", "definition": "由解释器直接执行、用于自动化编排任务的程序文本", "examples": ["使用 Python 脚本自动校验 JSONL 词条格式"]}
+{"word": "数据库", "pinyin": "shu4 ju4 ku4", "pos": "n", "category": "tech", "definition": "按特定模型组织、持久化存储并支持高效查询与事务的数据系统", "examples": ["移动端爬虫使用 Room 数据库保存任务与结果"]}
+{"word": "索引", "pinyin": "suo3 yin3", "pos": "n", "category": "tech", "definition": "为加速数据定位与检索而建立的辅助映射结构", "examples": ["全仓库发行版索引汇总了全部 16 个仓库的最新版本"]}
+{"word": "查询", "pinyin": "cha2 xun2", "pos": "v", "category": "basic", "definition": "按指定条件从数据集或词典中检索目标记录", "examples": ["支持按词条精确查询和按拼音模糊查询"]}
+{"word": "分词", "pinyin": "fen1 ci2", "pos": "v", "category": "tech", "definition": "将连续的中文文本切分为有意义的词语序列的处理过程", "examples": ["词典是中文分词与自然语言处理的基础资源"]}
+{"word": "语义", "pinyin": "yu3 yi4", "pos": "n", "category": "tech", "definition": "语言符号、词句或程序结构所表达的实际含义", "examples": ["汉字语义注册表明确登记关键字与操作符含义"]}
+{"word": "语法", "pinyin": "yu3 fa3", "pos": "n", "category": "tech", "definition": "规定词句或程序代码如何合法组合的结构规则", "examples": ["语法分析器将词法单元流构造成抽象语法树"]}
+{"word": "词法", "pinyin": "ci2 fa3", "pos": "n", "category": "tech", "definition": "将源码字符序列切分为关键字、标识符、常量等记号的规则", "examples": ["词法分析是编译流水线的第一道核心阶段"]}
+{"word": "汉字", "pinyin": "han4 zi4", "pos": "n", "category": "basic", "definition": "记录汉语的语素文字，兼具表意与表音特征", "examples": ["UTF-8 编码能够无损表示全部常用与扩展区汉字"]}
+{"word": "拼音", "pinyin": "pin1 yin1", "pos": "n", "category": "basic", "definition": "用拉丁字母和声调标注现代标准汉语读音的方案", "examples": ["拼音字段支持数字声调以便于键盘检索"]}
+{"word": "部首", "pinyin": "bu4 shou3", "pos": "n", "category": "basic", "definition": "汉字字形归类与字典检字所依据的共同偏旁部件", "examples": ["按部首和笔画数可以快速定位生僻汉字"]}
+{"word": "笔画", "pinyin": "bi3 hua4", "pos": "n", "category": "basic", "definition": "书写汉字时不间断一次写成的点、横、竖、撇、捺等基本线条", "examples": ["记录每个单字的总笔画数便于排序"]}
+{"word": "释义", "pinyin": "shi4 yi4", "pos": "n", "category": "basic", "definition": "对字词、术语或成语含义所作的简明解释", "examples": ["每条词典记录都必须包含非空释义"]}
+{"word": "成语", "pinyin": "cheng2 yu3", "pos": "n", "category": "basic", "definition": "汉语中长期沿用、结构凝练、意义完整的固定短语，多为四字", "examples": ["成语条目可附带历史出处与现代例句"]}
+{"word": "协作", "pinyin": "xie2 zuo4", "pos": "v", "category": "basic", "definition": "多方明确分工并通过接口和规范配合达成共同目标", "examples": ["多仓库协作强调保留源历史与契约驱动"]}
+{"word": "验证", "pinyin": "yan4 zheng4", "pos": "v", "category": "tech", "definition": "以可复现的测试输出或运行证据确认某项能力真实有效", "examples": ["未经运行验证的功能不得标注为已完成"]}

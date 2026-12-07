@@ -1,0 +1,28 @@
+name: Dictionary CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate JSONL dictionary & corpus
+        run: python3 scripts/validate_entries.py
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: CLI smoke tests
+        run: |
+          python3 tools/dict_cli.py stats
+          python3 tools/dict_cli.py lookup 内核
+          python3 tools/dict_cli.py search 实事求是 --field word
+          python3 tools/dict_cli.py corpus-freq --top 5
