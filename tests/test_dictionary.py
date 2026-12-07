@@ -36,8 +36,8 @@ class TestDictionary(unittest.TestCase):
         pinyin_hits = dict_cli.search_entries(self.entries, "nei4 he2", field="pinyin")
         self.assertTrue(any(h["word"] == "内核" for h in pinyin_hits))
 
-        def_hits = dict_cli.search_entries(self.entries, "编译", field="definition")
-        self.assertGreaterEqual(len(def_hits), 1)
+        def_hits = dict_cli.search_entries(self.entries, "操作系统", field="definition")
+        self.assertGreaterEqual(len(def_hits), 2)
 
     def test_search_prefix_and_regex(self) -> None:
         prefix_hits = dict_cli.search_entries(self.entries, "操作", field="word", prefix=True)
