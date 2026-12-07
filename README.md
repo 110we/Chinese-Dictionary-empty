@@ -17,3 +17,7 @@ tools/     导入、去重、校验脚本
 1. 先提交目录结构与格式说明（FORMAT.md）
 2. 再分批提交词条 / 语料，单次提交不超过 5000 条
 3. 提交前做去重与编码校验（UTF-8、无 BOM）
+
+## 发行版
+
+- 最新正式发行版：[`v1.0.0`](https://github.com/110we/Chinese-Dictionary-empty/releases/tag/v1.0.0)（含完整发行包与 `SHA256SUMS.txt` 校验清单）。

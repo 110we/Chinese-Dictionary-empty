@@ -1,0 +1,50 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag"
+        required: true
+        default: "v1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: 校验并发布词典骨架发行包
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 校验词条格式
+        run: python3 scripts/validate_entries.py
+      - name: 打包发行包与 SHA256SUMS
+        id: pack
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "${GITHUB_EVENT_NAME}" == "workflow_dispatch" ]]; then
+            TAG="${{ github.event.inputs.tag }}"
+          fi
+          VER="${TAG#v}"
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          mkdir -p out
+          tar --exclude='./.git' --exclude='./out' -czf "out/Chinese-Dictionary-${VER}.tar.gz" .
+          (cd out && sha256sum "Chinese-Dictionary-${VER}.tar.gz" > SHA256SUMS.txt)
+      - name: 发布 GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ steps.pack.outputs.tag }}"
+          NOTES="## Chinese-Dictionary ${TAG}\n\n中文词典与语料仓库结构基线发行包（含 JSONL 格式规范、零依赖校验脚本 \`scripts/validate_entries.py\` 与 \`SHA256SUMS.txt\`）。"
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" out/* --clobber
+          else
+            printf '%b\n' "${NOTES}" | gh release create "${TAG}" out/* --title "Chinese-Dictionary ${TAG}" --notes-file -
+          fi
